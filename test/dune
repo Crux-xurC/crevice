@@ -1,0 +1,4 @@
+(test
+ (name test_crevice)
+ (libraries crevice yojson)
+ (deps fixture/.fixture.objs/byte/fixture__Calc.cmt))

@@ -1,0 +1,3 @@
+; A module only for crevice's tests: its .cmt is what the tests read.
+(library
+ (name fixture))
